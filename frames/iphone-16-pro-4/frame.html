@@ -7,61 +7,173 @@
 
   <div class="tabs-bg"></div>
   <div class="tabs-active"></div>
-  <p class="tabs-text"><span>breakfast</span>  lunch  dinner  snacks</p>
-
-  <p class="hint hint-top">Tap a tile to learn about a food type.</p>
+  <p class="tabs-text" role="tablist" aria-label="Meal"><span role="tab" tabindex="0" data-meal="breakfast">breakfast</span><span role="tab" tabindex="-1" data-meal="lunch">lunch</span><span role="tab" tabindex="-1" data-meal="dinner">dinner</span><span role="tab" tabindex="-1" data-meal="snacks">snacks</span></p>
 
   <div class="card"></div>
-  <!-- Tile face 1: food type (default) -->
-  <div class="face face-type">
-    <img src="assets/frame-4/image1.png" alt="Grain foods" style="left:42.98px;top:286.23px;width:309.683px;height:169.661px;object-fit:cover">
-    <p style="left:33px;top:492px;font-size:36px;white-space:nowrap">Grain (cereal) foods</p>
-    <p style="left:33px;top:536px;width:336px;font-size:18px">mostly wholegrain and/or high cereal fibre varieties</p>
-  </div>
 
-  <!-- Tile face 2: serve size (same tile, other side) -->
-  <div class="face face-serve" hidden>
-    <p style="left:31px;top:219px;width:301px;font-size:20px;font-weight:700">What is a serve of grain (cereal) food?</p>
-    <div class="serves">
-      <p>         1 slice (40g) bread</p>
-      <p>1/2 medium (40g) roll or flat bread</p>
-      <p>1/2 cup (75-120g) cooked rice, pasta,</p>
-      <p>                               noodles, barley,</p>
-      <p>                               buckwheat,</p>
-      <p>                               semolina, polenta,</p>
-      <p>                               bulgur or quinoa</p>
-      <p>      1/2 cup (120g) cooked porridge</p>
-      <p>       2/3 cup (30g) wheat cereal flakes</p>
-      <p>               1/4 (30g) muesli</p>
-      <p>                  3 (35g) crispbreads</p>
-      <p>                  1 (60g) crumpet</p>
-      <p>         1 small (35g) English muffin or</p>
-      <p>                               scone</p>
+  <!-- One tile per food type. The left/right arrows swap which one is shown (the frame stays put).
+       Each tile has two faces: food type (default) and serve size (the black arrow flips between them). -->
+
+  <!-- Grain (cereal) foods (was iPhone 16 Pro - 4) -->
+  <section class="tile" data-type="grains">
+    <div class="face face-type">
+      <img src="assets/frame-4/image1.png" alt="Grain foods" style="left:46.1585px;top:349.17px;width:309.683px;height:169.661px;object-fit:cover">
+      <p style="left:33px;top:221px;font-size:28px;white-space:nowrap">Grain / cereal</p>
+      <p style="left:33px;top:255px;width:336px;font-size:18px">mostly wholegrain and/or high cereal fibre varieties</p>
     </div>
-  </div>
+    <div class="face face-serve" hidden>
+      <p style="left:31px;top:219px;width:301px;font-size:20px;font-weight:700">1 serve of grain / cereal is:</p>
+      <div class="serves">
+        <ul>
+          <li>1 slice (40g) bread</li>
+          <li>½ medium (40g) roll or flat bread</li>
+          <li>½ cup (75-120g) cooked rice, pasta, noodles, barley, buckwheat, semolina, polenta, bulgur or quinoa</li>
+          <li>½ cup (120g) cooked porridge</li>
+          <li>⅔ cup (30g) wheat cereal flakes</li>
+          <li>¼ (30g) muesli</li>
+          <li>3 (35g) crispbreads</li>
+          <li>1 (60g) crumpet</li>
+          <li>1 small (35g) English muffin or scone</li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
-  <div class="swipe-zone" aria-label="Drag down to log one serve"></div>
+  <!-- Vegetables, legumes and beans (was iPhone 16 Pro - 6) -->
+  <section class="tile" data-type="veg" hidden>
+    <div class="face face-type">
+      <img src="assets/frame-6/image2.png" alt="Vegetables" style="left:51.5px;top:340.5px;width:299px;height:187px;object-fit:cover">
+      <p style="left:33px;top:221px;width:337px;font-size:28px">Vegetables, legumes and beans</p>
+      <p style="left:33px;top:289px;width:336px;font-size:18px">including canned varieties</p>
+    </div>
+    <div class="face face-serve" hidden>
+      <p style="left:31px;top:219px;width:301px;font-size:20px;font-weight:700">1 serve of vegetables is:</p>
+      <div class="serves">
+        <ul>
+          <li>½ cup cooked green or orange vegetables (for example, broccoli, spinach, carrots or pumpkin)</li>
+          <li>½ cup cooked dried or canned beans, peas or lentils (preferably with no added salt)</li>
+          <li>1 cup green leafy or raw salad vegetables</li>
+          <li>½ cup sweet corn</li>
+          <li>½ medium potato or other starchy vegetables (sweet potato, taro or cassava)</li>
+          <li>1 medium tomato</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lean meat, poultry, fish, eggs, nuts, seeds and legumes (was iPhone 16 Pro - 8) -->
+  <section class="tile" data-type="meat" hidden>
+    <div class="face face-type">
+      <img src="assets/frame-6/image3.png" alt="Lean meat, poultry, fish, eggs, nuts, seeds and legumes" style="left:60.9065px;top:341.06px;width:280.187px;height:185.876px;object-fit:cover">
+      <p style="left:33px;top:221px;width:337px;font-size:28px">Lean meat</p>
+      <p style="left:33px;top:255px;width:336px;font-size:18px">including poultry, fish, eggs, nuts, seeds, legumes and beans</p>
+    </div>
+    <div class="face face-serve" hidden>
+      <p style="left:31px;top:219px;width:301px;font-size:20px;font-weight:700">1 serve of lean meat is:</p>
+      <div class="serves">
+        <ul>
+          <li>65g cooked lean red meats such as beef, lamb, veal, pork, goat or kangaroo (about 90-100g raw)</li>
+          <li>80g cooked lean poultry such as chicken or turkey (100g raw)</li>
+          <li>100g cooked fish fillet (about 115g raw) or one small can of fish</li>
+          <li>2 large (120g) eggs</li>
+          <li>1 cup (150g) cooked or canned legumes/beans such as lentils, chick peas</li>
+          <li>170g tofu</li>
+          <li>30g nuts, seeds, peanut butter</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dairy products (was iPhone 16 Pro - 9) -->
+  <section class="tile" data-type="dairy" hidden>
+    <div class="face face-type">
+      <img src="assets/frame-6/image4.png" alt="Dairy products" style="left:67.437px;top:341.04px;width:267.126px;height:185.912px;object-fit:cover">
+      <p style="left:33px;top:221px;width:337px;font-size:28px">Dairy and dairy alternatives</p>
+    </div>
+    <div class="face face-serve" hidden>
+      <p style="left:31px;top:219px;width:301px;font-size:20px;font-weight:700">1 serve of dairy / alternative is:</p>
+      <div class="serves">
+        <ul>
+          <li>1 cup (250ml) fresh, UHT long life, reconstituted powdered milk or buttermilk</li>
+          <li>½ cup (120ml) evaporated milk</li>
+          <li>2 slices (40g) or 4 x 3 x 2cm cube (40g) of hard cheese, such as cheddar</li>
+          <li>½ cup (120g) ricotta cheese</li>
+          <li>¾ cup (200g) yoghurt</li>
+          <li>1 cup (250ml) soy, rice or other cereal drink with at least 100mg of added calcium per 100ml</li>
+          <li>Non-dairy alternatives: ...</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fruits (was iPhone 16 Pro - 10) -->
+  <section class="tile" data-type="fruit" hidden>
+    <div class="face face-type">
+      <img src="assets/frame-6/image5.png" alt="Fruits" style="left:49px;top:360px;width:304px;height:148px;object-fit:cover">
+      <p style="left:33px;top:221px;width:337px;font-size:28px">Fruits</p>
+    </div>
+    <div class="face face-serve" hidden>
+      <p style="left:31px;top:219px;width:301px;font-size:20px;font-weight:700">1 serve of fruit is:</p>
+      <div class="serves">
+        <ul class="gap">
+          <li>1 medium apple, banana, orange or pear</li>
+          <li>2 small apricots, kiwi fruits or plums</li>
+          <li>1 cup diced or canned fruit (no added sugar)</li>
+        </ul>
+        <p>Or only occasionally:</p>
+        <ul>
+          <li>125ml (½ cup) fruit juice (no added sugar)</li>
+          <li>30g dried fruit (for example, 4 dried apricot halves, 1½ tablespoons of sultanas)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <a class="nav-left" href="#" role="button" aria-label="Previous food type"><img src="assets/arrow-left.svg" alt=""></a>
   <a class="nav-right" href="#" role="button" aria-label="Next food type"><img src="assets/arrow-right.svg" alt=""></a>
-  <a class="flip" href="#" role="button" aria-pressed="false" aria-label="Switch tile side">
-    <div class="flip-inner"><img src="assets/flip.svg" alt=""></div>
-  </a>
-
-  <p class="hint hint-bottom">Swipe a tile down to indicate the consumption of one serve.</p>
-
-  <div class="icon-fill grains" role="button" tabindex="0" aria-label="Reset grain serves" style="left:15px;top:759px;width:41.2245px;height:60px">
-    <img src="assets/frame-4/grains.svg" alt="" style="left:0;top:0;width:100%;height:100%">
-    <div class="fill"></div>
+  <div class="card-actions">
+    <p class="hint card-hint">Tap this tile to learn more</p>
+    <a class="flip" href="#" role="button" aria-pressed="false" aria-label="Switch tile side">
+      <div class="flip-inner"><img src="assets/flip.svg" alt=""></div>
+    </a>
   </div>
-  <img src="assets/frame-4/vegetables.svg" alt="" style="left:77px;top:764px;width:62.9746px;height:55px">
-  <img src="assets/frame-4/lean-meat.svg" alt="" style="left:156px;top:764px;width:65.0236px;height:55px">
-  <img src="assets/frame-4/dairy.svg" alt="" style="left:248px;top:760px;width:50px;height:58.7137px">
-  <img src="assets/frame-4/fruit.svg" alt="" style="left:316px;top:764px;width:70.7126px;height:55px">
-  <p class="count grain-count" style="left:21px">0/6</p>
-  <p class="count" style="left:93px">0/5</p>
-  <p class="count" style="left:166px">0/2.5</p>
-  <p class="count" style="left:249px">0/2.5</p>
-  <p class="count" style="left:336px">0/2</p>
+
+  <!-- Progress icons: only the icon of the food type on show responds to clicks. -->
+  <a class="icon" data-type="grains" href="#" role="button" aria-label="Grains progress" style="left:15px;top:759px;width:41.2245px;height:60px">
+    <img src="assets/frame-4/grains.svg" alt="">
+    <div class="fill"></div>
+    <div class="over mask-over" data-mask="grains" hidden></div>
+  </a>
+  <a class="icon" data-type="veg" href="#" role="button" aria-label="Vegetables: open the pulldown to log serves" style="left:77px;top:764px;width:62.9746px;height:55px">
+    <img src="assets/frame-4/vegetables.svg" alt="">
+    <img class="fill-img" src="assets/frame-6/vegetables-green.svg" alt="">
+    <div class="over mask-over" data-mask="vegetables" hidden></div>
+  </a>
+  <a class="icon" data-type="meat" href="#" role="button" aria-label="Lean meat progress" style="left:156px;top:764px;width:65.0236px;height:55px">
+    <img src="assets/frame-4/lean-meat.svg" alt="">
+    <img class="fill-img" src="assets/frame-6/lean-meat-green.svg" alt="">
+    <img class="over" src="assets/frame-6/lean-meat-red.svg" alt="" hidden>
+  </a>
+  <a class="icon" data-type="dairy" href="#" role="button" aria-label="Dairy progress" style="left:248px;top:760px;width:50px;height:58.7137px">
+    <img src="assets/frame-4/dairy.svg" alt="">
+    <img class="fill-img" src="assets/frame-6/dairy-green.svg" alt="">
+    <img class="over" src="assets/frame-6/dairy-red.svg" alt="" hidden>
+  </a>
+  <a class="icon" data-type="fruit" href="#" role="button" aria-label="Fruit progress" style="left:316px;top:764px;width:70.7126px;height:55px">
+    <img src="assets/frame-4/fruit.svg" alt="">
+    <img class="fill-img" src="assets/frame-6/fruit-green.svg" alt="">
+    <img class="over" src="assets/frame-6/fruit-red.svg" alt="" hidden>
+  </a>
+  <p class="count" data-type="grains" style="left:15px;width:41.2245px;text-align:center">0/6</p>
+  <select class="count-select" data-type="grains" aria-label="Serves of grain / cereal eaten" style="left:15px" hidden></select>
+  <p class="count" data-type="veg" style="left:77px;width:62.9746px;text-align:center">0/5</p>
+  <select class="count-select" data-type="veg" aria-label="Serves of vegetables eaten" style="left:108.4873px;transform:translateX(-50%)" hidden></select>
+  <p class="count" data-type="meat" style="left:156px;width:65.0236px;text-align:center">0/2.5</p>
+  <select class="count-select" data-type="meat" aria-label="Serves of lean meat eaten" style="left:188.5118px;transform:translateX(-50%)" hidden></select>
+  <p class="count" data-type="dairy" style="left:248px;width:50px;text-align:center">0/2.5</p>
+  <select class="count-select" data-type="dairy" aria-label="Serves of dairy eaten" style="left:273px;transform:translateX(-50%)" hidden></select>
+  <p class="count" data-type="fruit" style="left:316px;width:70.7126px;text-align:center">0/2.0</p>
+  <select class="count-select" data-type="fruit" aria-label="Serves of fruit eaten" style="left:351.3563px;transform:translateX(-50%)" hidden></select>
 
   <div class="done-btn"></div>
   <p class="done-label">Done</p>

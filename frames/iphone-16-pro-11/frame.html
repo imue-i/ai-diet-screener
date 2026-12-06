@@ -5,14 +5,16 @@
   <p class="heading">Daily Summary</p>
   <p class="date">Mon, 18 Aug</p>
 
-  <!-- progress icons: grey outline, green fill from the bottom, red once over the maximum -->
+  <!-- status icons: all green when the serves match the target exactly, all red when they are under or over it -->
   <div class="food" data-food="grains" style="left:15px;top:180px;width:41.2245px;height:60px">
     <img src="assets/frame-4/grains.svg" alt="Grain foods">
-    <div class="fill grains-fill"></div>
+    <img class="fill" src="assets/frame-6/grains-green.svg" alt="">
+    <img class="over" src="assets/frame-6/grains-red.svg" alt="" hidden>
   </div>
   <div class="food" data-food="veg" style="left:77px;top:185px;width:63.063px;height:55px">
     <img src="assets/frame-4/vegetables.svg" alt="Vegetables">
     <img class="fill" src="assets/frame-6/vegetables-green.svg" alt="">
+    <img class="over" src="assets/frame-6/vegetables-red.svg" alt="" hidden>
   </div>
   <div class="food" data-food="meat" style="left:156px;top:185px;width:65.0236px;height:55px">
     <img src="assets/frame-4/lean-meat.svg" alt="Lean meat">

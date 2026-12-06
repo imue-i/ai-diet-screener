@@ -9,16 +9,6 @@
 }
 #iphone-16-pro-11 .food img.over[hidden] { display: none; }
 
-/* grains has no coloured copies: tint its own shape, as on iPhone 16 Pro - 4 */
-#iphone-16-pro-11 .grains-fill {
-  --colour: #2FC900;
-  mix-blend-mode: multiply;
-  background: linear-gradient(to top, var(--colour) calc(var(--fill, 0) * 100%), transparent calc(var(--fill, 0) * 100%));
-  -webkit-mask: url("../../assets/frame-4/grains.svg") center / 100% 100% no-repeat;
-  mask: url("../../assets/frame-4/grains.svg") center / 100% 100% no-repeat;
-}
-#iphone-16-pro-11 .grains-fill.over { --colour: #ff0000; }
-
 #iphone-16-pro-11 .count { top: 154px; }
 #iphone-16-pro-11 .bar { top: 242px; width: 50px; height: 5px; background: #676767; }
 
@@ -31,6 +21,7 @@
 #iphone-16-pro-11 .tick[hidden] { display: none; }
 
 #iphone-16-pro-11 .headline { left: 15px; top: 280px; width: 360px; font-size: 24px; }
+#iphone-16-pro-11 .headline.long { font-size: 22px; white-space: nowrap; } /* longer text: stay on one line above the paragraph */
 #iphone-16-pro-11 .blurb { left: 15px; top: 319px; width: 360px; font-size: 18px; }
 #iphone-16-pro-11 .basket { left: 40px; top: 439px; width: 322px; height: 200px; object-fit: cover; }
 #iphone-16-pro-11 .closing { left: 15px; top: 667px; width: 360px; font-size: 24px; }

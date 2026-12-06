@@ -8,7 +8,7 @@
   text-decoration: none;
 }
 #iphone-16-pro-2 a.tile { cursor: pointer; transition: background .15s; }
-#iphone-16-pro-2 a.tile:hover { background: #e6e6e6; }
+#iphone-16-pro-2 a.tile:not(.no-hover):hover { background: #e6e6e6; }
 #iphone-16-pro-2 a.tile:active { background: #d9d9d9; }
 #iphone-16-pro-2 a.tile:focus-visible { outline: 3px solid #888; outline-offset: 2px; }
 #iphone-16-pro-2 .ico { position: absolute; display: block; max-width: none; pointer-events: none; }

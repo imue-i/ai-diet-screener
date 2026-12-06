@@ -1,4 +1,4 @@
-/* Shared by the "Daily Intake" frames (iPhone 16 Pro - 4 and - 5).
+/* Shared by the "Daily Intake" frames (iPhone 16 Pro - 4).
    All positions are in the 402x874 frame's coordinate space. */
 .daily-intake { position: absolute; inset: 0; color: #000; line-height: normal; }
 .daily-intake > * { position: absolute; }

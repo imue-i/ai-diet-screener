@@ -1,6 +1,6 @@
 // App shell: loads each frame from frames/<id>/ and handles navigation + scaling.
 // To add a frame: create frames/<id>/{frame.html,frame.css,frame.js} and list it here.
-const FRAMES = ['iphone-16-pro-1', 'iphone-16-pro-2', 'iphone-16-pro-4', 'iphone-16-pro-6', 'iphone-16-pro-8', 'iphone-16-pro-9', 'iphone-16-pro-10', 'iphone-16-pro-11'];
+const FRAMES = ['iphone-16-pro-1', 'iphone-16-pro-2', 'iphone-16-pro-4', 'iphone-16-pro-11', 'iphone-16-pro-50'];
 
 const stage = document.getElementById('stage');
 const screens = new Map();

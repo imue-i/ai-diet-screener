@@ -1,0 +1,16 @@
+{
+  "meals": {
+    "breakfast": {
+      "description": "1 cup cooked rolled-oat porridge made with 1 cup (250 ml) reduced-fat milk, topped with 1 sliced medium banana. (grains 2, dairy 1, fruit 1)"
+    },
+    "lunch": {
+      "description": "Wholemeal sandwich of 2 slices of bread filled with 80 g cooked skinless chicken breast, 2 slices (40 g) cheddar, 1 cup lettuce and spinach leaves, and 1 sliced medium tomato. (grains 2, veg 2, meat/alternatives 1, dairy 1)"
+    },
+    "dinner": {
+      "description": "100 g grilled salmon fillet with 1 cup cooked brown rice, 1/2 cup each of steamed broccoli, carrots and green beans, and 1 cup garden salad. (grains 2, veg 3, meat/alternatives 1)"
+    },
+    "snacks": {
+      "description": "1 medium apple, 100 g tub of plain reduced-fat yoghurt and a small handful (15 g) of unsalted almonds. (fruit 1, dairy 0.5, meat/alternatives 0.5)"
+    }
+  }
+}

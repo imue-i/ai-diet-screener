@@ -1,0 +1,48 @@
+/* iPhone 16 Pro - 50 (meal suggestions). Positions are in the 402x874 frame's coordinate space;
+   inside a .meal they are relative to the top of that meal's grey box. */
+#iphone-16-pro-50 .suggestions { position: absolute; inset: 0; color: #000; line-height: normal; }
+#iphone-16-pro-50 .suggestions > * { position: absolute; }
+#iphone-16-pro-50 .heading { left: 20px; top: 90px; width: 362px; font-size: 36px; font-weight: 400; }
+
+/* one meal: tab + plus button above a grey box holding the suggestion */
+#iphone-16-pro-50 .meal { left: 0; width: 402px; height: 125px; }
+#iphone-16-pro-50 .meal > * { position: absolute; }
+#iphone-16-pro-50 .tab { top: -34px; height: 29px; padding-left: 3px; font-size: 24px; font-weight: 400; color: #fff; white-space: nowrap; }
+#iphone-16-pro-50 .box { left: 10px; top: 0; width: 382px; height: 125px; background: #d9d9d9; border-radius: 4px; }
+#iphone-16-pro-50 .items { left: 20px; top: 0; width: 362px; padding-left: 27px; font-size: 18px; list-style: disc outside; }
+
+/* serves note from the meal plan, in the free space left of the icon row */
+#iphone-16-pro-50 .serves { left: 20px; top: 90px; width: 165px; font-size: 13px; line-height: 15px; color: #444; }
+
+/* plain buttons: strip the browser look, keep it keyboard focusable */
+#iphone-16-pro-50 button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+#iphone-16-pro-50 button:focus-visible { outline: 3px solid #888; outline-offset: 2px; }
+#iphone-16-pro-50 button img { display: block; max-width: none; pointer-events: none; }
+
+#iphone-16-pro-50 .plus { top: -34px; width: 50px; height: 30px; background: #d9d9d9; border: 1px solid #000; }
+#iphone-16-pro-50 .plus span { position: absolute; left: 13px; top: -7px; font-size: 32px; font-weight: 700; line-height: normal; }
+
+/* the 40px round arrows: the design flips one vertically and turns the other round */
+#iphone-16-pro-50 .arrow { top: 41px; width: 40px; height: 40px; border-radius: 50%; }
+#iphone-16-pro-50 .arrow.prev { left: 11px; transform: scaleY(-1); }
+#iphone-16-pro-50 .arrow.next { left: 351px; transform: rotate(180deg); }
+
+#iphone-16-pro-50 .change, #iphone-16-pro-50 .report, #iphone-16-pro-50 .delete { top: 88px; height: 30px; }
+#iphone-16-pro-50 .change { left: 192px; width: 24.3103px; }
+#iphone-16-pro-50 .report { left: 226px; width: 32.2598px; }
+#iphone-16-pro-50 .delete { left: 268px; width: 24px; }
+#iphone-16-pro-50 .change img, #iphone-16-pro-50 .report img, #iphone-16-pro-50 .delete img { position: absolute; left: 0; top: 0; }
+#iphone-16-pro-50 .change img.inner { left: 0.3px; top: 5.1px; }
+#iphone-16-pro-50 .arrow:hover, #iphone-16-pro-50 .change:hover, #iphone-16-pro-50 .report:hover, #iphone-16-pro-50 .delete:hover { opacity: .65; }
+
+/* grey push buttons (Recipe, Home, Save) */
+#iphone-16-pro-50 .btn {
+  height: 30px; background: #d9d9d9; border: 1px solid #000; border-radius: 5px;
+  box-shadow: 4px 4px 4px rgba(0, 0, 0, .25); font-size: 18px; transition: background .15s;
+}
+#iphone-16-pro-50 .btn:hover { background: #c4c4c4; }
+#iphone-16-pro-50 .btn:active { background: #b0b0b0; }
+#iphone-16-pro-50 .recipe { left: 302px; top: 88px; width: 80px; text-align: left; padding-left: 8px; }
+#iphone-16-pro-50 .home-btn, #iphone-16-pro-50 .save-btn { top: 834px; width: 100px; }
+#iphone-16-pro-50 .home-btn { left: 91px; } /* the pair (100 + 20 gap + 100) is centred in the 402px frame */
+#iphone-16-pro-50 .save-btn { left: 211px; }
