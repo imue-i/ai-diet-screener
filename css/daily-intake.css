@@ -1,0 +1,58 @@
+/* Shared by the "Daily Intake" frames (iPhone 16 Pro - 4 and - 5).
+   All positions are in the 402x874 frame's coordinate space. */
+.daily-intake { position: absolute; inset: 0; color: #000; line-height: normal; }
+.daily-intake > * { position: absolute; }
+.daily-intake img { display: block; max-width: none; pointer-events: none; }
+
+.daily-intake .heading { left: 21px; top: 90px; font-size: 36px; white-space: nowrap; }
+.daily-intake .date { left: 278px; top: 107px; font-size: 18px; white-space: nowrap; }
+
+/* tabs */
+.daily-intake .tabs-bg { left: 18px; top: 136px; width: 366px; height: 29px; background: #d9d9d9; }
+.daily-intake .tabs-active { left: 18px; top: 136px; width: 116px; height: 29px; background: #676767; }
+.daily-intake .tabs-text { left: 21px; top: 136px; font-size: 24px; white-space: pre; }
+.daily-intake .tabs-text span { color: #fff; }
+
+.daily-intake .hint { left: 21px; width: 360px; font-size: 20px; }
+.daily-intake .hint-top { top: 175px; }
+.daily-intake .hint-bottom { top: 669px; }
+
+/* card */
+.daily-intake .card { left: 21px; top: 209px; width: 360px; height: 450px; background: #f2f2f2; border: 1px solid #000; border-radius: 10px; }
+.daily-intake .nav-left { left: 26px; top: 399px; width: 50px; height: 50px; }
+.daily-intake .nav-right { left: 326px; top: 399px; width: 50px; height: 50px; transform: rotate(180deg); }
+
+/* black arrow at the card's top right: flips the card (clickable) */
+.daily-intake .flip {
+  left: 328px; top: 209px; width: 50.8px; height: 62.137px;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; border-radius: 6px;
+}
+.daily-intake .flip:hover { background: rgba(0, 0, 0, .07); }
+.daily-intake .flip:active { background: rgba(0, 0, 0, .14); }
+.daily-intake .flip:focus-visible { outline: 3px solid #888; outline-offset: 2px; }
+.daily-intake .flip .flip-inner { flex: none; width: 40.02px; height: 40.54px; transform: rotate(134.18deg) skewX(-11.44deg); }
+.daily-intake .flip img { width: 100%; height: 100%; }
+
+/* swipe zone */
+.daily-intake .count { top: 733px; font-size: 18px; white-space: nowrap; }
+.daily-intake .food { }
+
+/* Done button */
+.daily-intake .done-btn { left: 292px; top: 834px; width: 80px; height: 30px; background: #d9d9d9; border: 1px solid #000; border-radius: 5px; box-shadow: 4px 4px 4px rgba(0, 0, 0, .25); }
+.daily-intake .done-label { left: 309px; top: 838px; font-size: 18px; white-space: nowrap; }
+.daily-intake .done-btn { cursor: pointer; transition: background .15s; }
+.daily-intake .done-label { pointer-events: none; } /* clicks and hover go to the button beneath */
+
+/* hover / pressed / keyboard-focus feedback for action buttons (same idea as the home-screen tiles) */
+.daily-intake .done-btn:hover { background: #c4c4c4; }
+.daily-intake .done-btn:active { background: #b0b0b0; }
+.daily-intake .done-btn:focus-visible { outline: 3px solid #888; outline-offset: 2px; }
+.daily-intake a.nav-left, .daily-intake a.nav-right { border-radius: 6px; transition: background .15s; }
+.daily-intake a.nav-left:hover, .daily-intake a.nav-right:hover { background: rgba(0, 0, 0, .07); }
+.daily-intake a.nav-left:active, .daily-intake a.nav-right:active { background: rgba(0, 0, 0, .14); }
+.daily-intake a.nav-left:focus-visible, .daily-intake a.nav-right:focus-visible { outline: 3px solid #888; outline-offset: 2px; }
+
+/* nav arrows are links wrapping the arrow image */
+.daily-intake a.nav-left, .daily-intake a.nav-right { display: block; cursor: pointer; }
+.daily-intake a.nav-left img, .daily-intake a.nav-right img { width: 100%; height: 100%; }

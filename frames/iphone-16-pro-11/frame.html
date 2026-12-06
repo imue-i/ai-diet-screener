@@ -1,0 +1,59 @@
+<div class="status-bar"></div>
+<img class="corner" src="assets/polygon.svg" alt="">
+
+<div class="daily-intake">
+  <p class="heading">Daily Summary</p>
+  <p class="date">Mon, 18 Aug</p>
+
+  <!-- progress icons: grey outline, green fill from the bottom, red once over the maximum -->
+  <div class="food" data-food="grains" style="left:15px;top:180px;width:41.2245px;height:60px">
+    <img src="assets/frame-4/grains.svg" alt="Grain foods">
+    <div class="fill grains-fill"></div>
+  </div>
+  <div class="food" data-food="veg" style="left:77px;top:185px;width:63.063px;height:55px">
+    <img src="assets/frame-4/vegetables.svg" alt="Vegetables">
+    <img class="fill" src="assets/frame-6/vegetables-green.svg" alt="">
+  </div>
+  <div class="food" data-food="meat" style="left:156px;top:185px;width:65.0236px;height:55px">
+    <img src="assets/frame-4/lean-meat.svg" alt="Lean meat">
+    <img class="fill" src="assets/frame-6/lean-meat-green.svg" alt="">
+    <img class="over" src="assets/frame-6/lean-meat-red.svg" alt="" hidden>
+  </div>
+  <div class="food" data-food="dairy" style="left:248px;top:181px;width:50px;height:58.7137px">
+    <img src="assets/frame-4/dairy.svg" alt="Dairy">
+    <img class="fill" src="assets/frame-6/dairy-green.svg" alt="">
+    <img class="over" src="assets/frame-6/dairy-red.svg" alt="" hidden>
+  </div>
+  <div class="food" data-food="fruit" style="left:316px;top:185px;width:70.7126px;height:55px">
+    <img src="assets/frame-4/fruit.svg" alt="Fruit">
+    <img class="fill" src="assets/frame-6/fruit-green.svg" alt="">
+    <img class="over" src="assets/frame-6/fruit-red.svg" alt="" hidden>
+  </div>
+
+  <p class="count" data-count="grains" style="left:21px">0/6</p>
+  <p class="count" data-count="veg" style="left:93px">0/5</p>
+  <p class="count" data-count="meat" style="left:159px">0/2.5</p>
+  <p class="count" data-count="dairy" style="left:242px">0/2.5</p>
+  <p class="count" data-count="fruit" style="left:338px">0/2</p>
+
+  <!-- grey bar under a food whose target is not exactly met; a tick replaces it when it is -->
+  <div class="bar" data-bar="grains" style="left:10px"></div>
+  <div class="bar" data-bar="veg" style="left:83px"></div>
+  <div class="bar" data-bar="meat" style="left:156px"></div>
+  <div class="bar" data-bar="dairy" style="left:248px"></div>
+  <div class="bar" data-bar="fruit" style="left:330px"></div>
+  <div class="tick" data-tick="grains" style="left:57px" hidden><i></i><i></i><img src="assets/frame-11/tick-badge.svg" alt=""></div>
+  <div class="tick" data-tick="veg" style="left:131px" hidden><i></i><i></i><img src="assets/frame-11/tick-badge.svg" alt=""></div>
+  <div class="tick" data-tick="meat" style="left:202px" hidden><i></i><i></i><img src="assets/frame-11/tick-badge.svg" alt=""></div>
+  <div class="tick" data-tick="dairy" style="left:278px" hidden><i></i><i></i><img src="assets/frame-11/tick-badge.svg" alt=""></div>
+  <div class="tick" data-tick="fruit" style="left:372px" hidden><i></i><i></i><img src="assets/frame-11/tick-badge.svg" alt=""></div>
+
+  <p class="headline">You’re nearly there!</p>
+  <p class="blurb">Just a little boost in veggies and fruit can help support your energy, digestion, and overall well-being.</p>
+  <img class="basket" src="assets/frame-11/image17.png" alt="A basket of fruit and vegetables">
+  <p class="closing">Small changes, big impact!</p>
+
+  <a class="meals" href="#" role="button">Check out our meal suggestions</a>
+
+  <a class="home-btn" href="#" role="button">Home</a>
+</div>

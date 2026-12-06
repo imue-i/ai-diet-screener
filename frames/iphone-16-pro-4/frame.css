@@ -1,0 +1,25 @@
+@import url("../../css/daily-intake.css");
+
+/* iPhone 16 Pro - 4 (daily intake): the tile has two faces, toggled by the black arrow */
+#iphone-16-pro-4 .face { inset: 0; pointer-events: none; }
+#iphone-16-pro-4 .face > * { position: absolute; }
+
+#iphone-16-pro-4 .serves { left: 31px; top: 277px; width: 340px; font-size: 18px; }
+/* pre on the lines only: the leading spaces centre/indent them as in the design */
+#iphone-16-pro-4 .serves p { line-height: 26px; white-space: pre; }
+
+/* drag-down area over the tile (sits under the arrows) */
+#iphone-16-pro-4 .swipe-zone { left: 21px; top: 209px; width: 360px; height: 450px; touch-action: none; cursor: grab; }
+#iphone-16-pro-4 .swipe-zone.dragging { cursor: grabbing; }
+
+/* grain icon fill: dark green clipped to the icon's own shape, rising from its bottom */
+#iphone-16-pro-4 .icon-fill > * { position: absolute; }
+#iphone-16-pro-4 .icon-fill .fill {
+  inset: 0; mix-blend-mode: multiply; pointer-events: none;
+  background: linear-gradient(to top, #2FC900 calc(var(--fill, 0) * 100%), transparent calc(var(--fill, 0) * 100%));
+  -webkit-mask: url("../../assets/frame-4/grains.svg") center / 100% 100% no-repeat;
+  mask: url("../../assets/frame-4/grains.svg") center / 100% 100% no-repeat;
+  transition: background 0.2s;
+}
+
+#iphone-16-pro-4 .icon-fill.grains { cursor: pointer; }

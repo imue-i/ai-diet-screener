@@ -1,0 +1,64 @@
+<div class="status-bar"></div>
+<img class="corner" src="assets/polygon.svg" alt="">
+
+<div class="daily-intake">
+  <p class="heading">Daily Intake</p>
+  <p class="date">Mon, 18 Aug</p>
+
+  <div class="tabs-bg"></div>
+  <div class="tabs-active"></div>
+  <p class="tabs-text"><span>breakfast</span>  lunch  dinner  snacks</p>
+
+  <p class="hint hint-top">Tap a tile to learn about a food type.</p>
+
+  <div class="card"></div>
+  <!-- Tile face 1: food type (default) -->
+  <div class="face face-type">
+    <img src="assets/frame-6/image5.png" alt="Fruits" style="left:50px;top:271px;width:304px;height:148px;object-fit:cover">
+    <p style="left:33px;top:492px;width:337px;font-size:36px">Fruits</p>
+  </div>
+
+  <!-- Tile face 2: serve size (from iPhone 16 Pro - 36) -->
+  <div class="face face-serve" hidden>
+    <p style="left:31px;top:219px;width:301px;font-size:20px;font-weight:700">What is a serve of fruit?</p>
+    <div class="serves">
+      <p>A standard serve is about 150g (350kJ) or:</p>
+      <ul class="gap">
+        <li>1 medium apple, banana, orange or pear</li>
+        <li>2 small apricots, kiwi fruits or plums</li>
+        <li>1 cup diced or canned fruit (no added sugar)</li>
+      </ul>
+      <p>Or only occasionally:</p>
+      <ul>
+        <li>125ml (½ cup) fruit juice (no added sugar)</li>
+        <li>30g dried fruit (for example, 4 dried apricot halves, 1½ tablespoons of sultanas)</li>
+      </ul>
+    </div>
+  </div>
+
+  <a class="nav-left" href="#" role="button" aria-label="Previous food type"><img src="assets/arrow-left.svg" alt=""></a>
+  <a class="nav-right" href="#" role="button" aria-label="Next food type"><img src="assets/arrow-right.svg" alt=""></a>
+  <a class="flip" href="#" role="button" aria-pressed="false" aria-label="Switch tile side">
+    <div class="flip-inner"><img src="assets/flip.svg" alt=""></div>
+  </a>
+
+  <p class="hint hint-bottom">Swipe a tile down to indicate the consumption of one serve.</p>
+
+  <img src="assets/frame-4/grains.svg" alt="" style="left:15px;top:759px;width:41.2245px;height:60px">
+  <img src="assets/frame-4/vegetables.svg" alt="" style="left:77px;top:764px;width:62.9746px;height:55px">
+  <img src="assets/frame-4/lean-meat.svg" alt="" style="left:156px;top:764px;width:65.0236px;height:55px">
+  <img src="assets/frame-4/dairy.svg" alt="" style="left:248px;top:760px;width:50px;height:58.7137px">
+  <a class="fruit-icon" href="#" role="button" aria-label="Log a serve of fruit (double-click to reset)" style="left:316px;top:764px;width:70.7126px;height:55px">
+    <img src="assets/frame-4/fruit.svg" alt="">
+    <img class="fruit-fill" src="assets/frame-6/fruit-green.svg" alt="">
+    <img class="fruit-over" src="assets/frame-6/fruit-red.svg" alt="" hidden>
+  </a>
+  <p class="count" style="left:21px">0/6</p>
+  <p class="count" style="left:93px">0/5</p>
+  <p class="count" style="left:166px">0/2.5</p>
+  <p class="count" style="left:249px">0/2.5</p>
+  <p class="count fruit-count" style="left:336px">0/2.0</p>
+
+  <div class="done-btn"></div>
+  <p class="done-label">Done</p>
+</div>

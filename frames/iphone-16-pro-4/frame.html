@@ -1,0 +1,68 @@
+﻿<div class="status-bar"></div>
+<img class="corner" src="assets/polygon.svg" alt="">
+
+<div class="daily-intake">
+  <p class="heading">Daily Intake</p>
+  <p class="date">Mon, 18 Aug</p>
+
+  <div class="tabs-bg"></div>
+  <div class="tabs-active"></div>
+  <p class="tabs-text"><span>breakfast</span>  lunch  dinner  snacks</p>
+
+  <p class="hint hint-top">Tap a tile to learn about a food type.</p>
+
+  <div class="card"></div>
+  <!-- Tile face 1: food type (default) -->
+  <div class="face face-type">
+    <img src="assets/frame-4/image1.png" alt="Grain foods" style="left:42.98px;top:286.23px;width:309.683px;height:169.661px;object-fit:cover">
+    <p style="left:33px;top:492px;font-size:36px;white-space:nowrap">Grain (cereal) foods</p>
+    <p style="left:33px;top:536px;width:336px;font-size:18px">mostly wholegrain and/or high cereal fibre varieties</p>
+  </div>
+
+  <!-- Tile face 2: serve size (same tile, other side) -->
+  <div class="face face-serve" hidden>
+    <p style="left:31px;top:219px;width:301px;font-size:20px;font-weight:700">What is a serve of grain (cereal) food?</p>
+    <div class="serves">
+      <p>         1 slice (40g) bread</p>
+      <p>1/2 medium (40g) roll or flat bread</p>
+      <p>1/2 cup (75-120g) cooked rice, pasta,</p>
+      <p>                               noodles, barley,</p>
+      <p>                               buckwheat,</p>
+      <p>                               semolina, polenta,</p>
+      <p>                               bulgur or quinoa</p>
+      <p>      1/2 cup (120g) cooked porridge</p>
+      <p>       2/3 cup (30g) wheat cereal flakes</p>
+      <p>               1/4 (30g) muesli</p>
+      <p>                  3 (35g) crispbreads</p>
+      <p>                  1 (60g) crumpet</p>
+      <p>         1 small (35g) English muffin or</p>
+      <p>                               scone</p>
+    </div>
+  </div>
+
+  <div class="swipe-zone" aria-label="Drag down to log one serve"></div>
+  <a class="nav-left" href="#" role="button" aria-label="Previous food type"><img src="assets/arrow-left.svg" alt=""></a>
+  <a class="nav-right" href="#" role="button" aria-label="Next food type"><img src="assets/arrow-right.svg" alt=""></a>
+  <a class="flip" href="#" role="button" aria-pressed="false" aria-label="Switch tile side">
+    <div class="flip-inner"><img src="assets/flip.svg" alt=""></div>
+  </a>
+
+  <p class="hint hint-bottom">Swipe a tile down to indicate the consumption of one serve.</p>
+
+  <div class="icon-fill grains" role="button" tabindex="0" aria-label="Reset grain serves" style="left:15px;top:759px;width:41.2245px;height:60px">
+    <img src="assets/frame-4/grains.svg" alt="" style="left:0;top:0;width:100%;height:100%">
+    <div class="fill"></div>
+  </div>
+  <img src="assets/frame-4/vegetables.svg" alt="" style="left:77px;top:764px;width:62.9746px;height:55px">
+  <img src="assets/frame-4/lean-meat.svg" alt="" style="left:156px;top:764px;width:65.0236px;height:55px">
+  <img src="assets/frame-4/dairy.svg" alt="" style="left:248px;top:760px;width:50px;height:58.7137px">
+  <img src="assets/frame-4/fruit.svg" alt="" style="left:316px;top:764px;width:70.7126px;height:55px">
+  <p class="count grain-count" style="left:21px">0/6</p>
+  <p class="count" style="left:93px">0/5</p>
+  <p class="count" style="left:166px">0/2.5</p>
+  <p class="count" style="left:249px">0/2.5</p>
+  <p class="count" style="left:336px">0/2</p>
+
+  <div class="done-btn"></div>
+  <p class="done-label">Done</p>
+</div>

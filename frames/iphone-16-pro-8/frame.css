@@ -1,0 +1,19 @@
+@import url("../../css/daily-intake.css");
+
+/* iPhone 16 Pro - 8 (lean meat); its back face is the tile from iPhone 16 Pro - 34 */
+#iphone-16-pro-8 .face { inset: 0; pointer-events: none; }
+#iphone-16-pro-8 .face > * { position: absolute; }
+
+#iphone-16-pro-8 .serves { left: 31px; top: 291px; width: 340px; font-size: 18px; line-height: 26px; }
+#iphone-16-pro-8 .serves ul { list-style: disc; }
+#iphone-16-pro-8 .serves li { margin-left: 27px; }
+
+/* lean-meat progress icon: grey base, green copy revealed from the bottom (--fill 0..1),
+   red copy covering the whole icon once the counter exceeds its maximum */
+#iphone-16-pro-8 .meat-icon { display: block; cursor: pointer; user-select: none; -webkit-user-select: none; }
+#iphone-16-pro-8 .meat-icon img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+#iphone-16-pro-8 .meat-fill {
+  clip-path: inset(calc((1 - var(--fill, 0)) * 100%) 0 0 0);
+  transition: clip-path .25s ease;
+}
+#iphone-16-pro-8 .meat-over[hidden] { display: none; }

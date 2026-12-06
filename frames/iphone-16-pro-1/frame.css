@@ -1,0 +1,9 @@
+/* iPhone 16 Pro - 1 (welcome) */
+#iphone-16-pro-1 { cursor: pointer; }
+
+#iphone-16-pro-1 .title { position: absolute; left: 21px; top: 90px; font-size: 48px; font-weight: 400; line-height: normal; white-space: nowrap; }
+#iphone-16-pro-1 .subtitle { position: absolute; left: 21px; top: 148px; font-size: 20px; font-weight: 400; line-height: normal; white-space: nowrap; }
+#iphone-16-pro-1 .hero { position: absolute; left: 67px; top: 283px; width: 267px; height: 327px; object-fit: cover; pointer-events: none; }
+#iphone-16-pro-1 .cta { position: absolute; left: 105px; top: 745px; font-size: 32px; font-weight: 400; line-height: normal; white-space: nowrap; transition: transform .15s; }
+#iphone-16-pro-1:hover .cta { transform: scale(1.04); }
+#iphone-16-pro-1:active .cta { transform: scale(.97); }

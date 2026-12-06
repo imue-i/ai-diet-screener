@@ -1,0 +1,19 @@
+@import url("../../css/daily-intake.css");
+
+/* iPhone 16 Pro - 6 (vegetables); its back face is the tile from iPhone 16 Pro - 7 */
+#iphone-16-pro-6 .face { inset: 0; pointer-events: none; }
+#iphone-16-pro-6 .face > * { position: absolute; }
+
+/* swipe-down area and vegetable progress icon */
+#iphone-16-pro-6 .card { touch-action: none; cursor: grab; }
+#iphone-16-pro-6 .veg-icon { display: block; cursor: pointer; }
+#iphone-16-pro-6 .veg-icon img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+/* green copy of the icon, revealed from the bottom: --fill is 0..1 */
+#iphone-16-pro-6 .veg-fill {
+  clip-path: inset(calc((1 - var(--fill, 0)) * 100% + 0px) 0 0 0);
+  transition: clip-path .25s ease;
+}
+
+#iphone-16-pro-6 .serves { left: 31px; top: 253px; width: 340px; font-size: 18px; line-height: 26px; }
+#iphone-16-pro-6 .serves ul { list-style: disc; }
+#iphone-16-pro-6 .serves li { margin-left: 27px; }

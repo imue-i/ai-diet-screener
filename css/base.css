@@ -1,0 +1,45 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body { height: 100%; }
+
+body {
+  background: #efefef;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+[hidden] { display: none !important; }
+
+/* The designs are 402x874; js/main.js sets --scale so they fit any laptop window. */
+.stage {
+  width: calc(402px * var(--scale, 1));
+  height: calc(874px * var(--scale, 1));
+  box-shadow: 0 10px 40px rgba(0, 0, 0, .18);
+  border-radius: calc(40px * var(--scale, 1));
+  overflow: hidden;
+}
+
+/* Shared frame container: every frame partial is wrapped in one of these. */
+.screen {
+  position: relative;
+  width: 402px;
+  height: 874px;
+  background: #fff;
+  color: #000;
+  overflow: hidden;
+  transform: scale(var(--scale, 1));
+  transform-origin: top left;
+  outline: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  animation: fade .25s ease;
+}
+.screen:focus-visible { box-shadow: inset 0 0 0 3px #888; }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+
+/* Elements shared by several frames */
+.status-bar { position: absolute; left: 0; top: 0; width: 402px; height: 60px; background: #d9d9d9; }
+.corner { position: absolute; left: 222px; top: 694px; width: 180px; height: 180px; pointer-events: none; }

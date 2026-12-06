@@ -1,0 +1,18 @@
+/* iPhone 16 Pro - 2 (home) */
+#iphone-16-pro-2 .tile {
+  position: absolute;
+  background: #f2f2f2;
+  box-shadow: inset 0 0 0 1px #000; /* 1px border without shifting child coordinates */
+  border-radius: 4px;
+  color: #000;
+  text-decoration: none;
+}
+#iphone-16-pro-2 a.tile { cursor: pointer; transition: background .15s; }
+#iphone-16-pro-2 a.tile:hover { background: #e6e6e6; }
+#iphone-16-pro-2 a.tile:active { background: #d9d9d9; }
+#iphone-16-pro-2 a.tile:focus-visible { outline: 3px solid #888; outline-offset: 2px; }
+#iphone-16-pro-2 .ico { position: absolute; display: block; max-width: none; pointer-events: none; }
+/* positions inside a tile are relative to the tile's top-left */
+#iphone-16-pro-2 .label { position: absolute; left: 0; width: 100%; text-align: center; font-size: 24px; line-height: normal; }
+
+#iphone-16-pro-2 .disclaimer { position: absolute; left: 29px; top: 686px; width: 352px; font-size: 20px; line-height: normal; }
